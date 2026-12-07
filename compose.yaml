@@ -287,7 +287,7 @@ services:
     logging: *rotated-logs
 
   sonarqube:
-    image: sonarqube:26.10.0.133078-community@sha256:f95aaa9016dd4e92c7d70691167a6d96dbb5d8acffd61eba1cb4335d364a7840
+    image: sonarqube:26.12.0.136340-community@sha256:94ee8e7807f7eabc591eb00000a71d6d4e13327e631a3af0cd9b8abe2d3d6be6
     profiles: [sonar]
     restart: unless-stopped
     depends_on:
